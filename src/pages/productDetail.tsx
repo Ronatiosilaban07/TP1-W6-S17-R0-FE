@@ -32,7 +32,7 @@ const ProductDetail: React.FC = () => {
       <div>
         <div className="border rounded-lg overflow-hidden mb-4">
           <img
-            src={product.image}
+            src={import.meta.env.VITE_BASE_URL_IMAGE + product.image}
             alt={product.name}
             className="w-full h-[500px] object-contain"
           />

@@ -22,7 +22,8 @@ const AdminUpdateProduct = () => {
         price: res.data.price,
         description: res.data.description,
       });
-      setPreview(res.data.image);
+      let Image = import.meta.env.VITE_BASE_URL_IMAGE + res.data.image
+      setPreview(Image);
     });
   }, [id]);
 

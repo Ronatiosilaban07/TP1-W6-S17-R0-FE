@@ -61,7 +61,7 @@ const ProductList: React.FC = () => {
                     {/* IMAGE */}
                     {product.image && (
                     <img
-                        src={product.image}
+                        src={import.meta.env.VITE_BASE_URL_IMAGE + product.image}
                         alt={product.name}
                         style={{
                         width: "100%",

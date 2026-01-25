@@ -12,6 +12,8 @@ import ProtectedAdminRoute from "./components/ProtectedAdminRoute";
 import PublicAdminRoute from "./components/PublicAdminRoute";
 
 function App() {
+  console.log('aaa',import.meta.env.BASE_URL_API);
+  
   return (
     <BrowserRouter>
       <Routes>

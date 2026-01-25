@@ -28,7 +28,7 @@ const AdminDetailProduct = () => {
 
       {product.image && (
         <img
-          src={product.image}
+          src={import.meta.env.VITE_BASE_URL_IMAGE + product.image}
           className="w-full h-72 object-contain my-4"
         />
       )}

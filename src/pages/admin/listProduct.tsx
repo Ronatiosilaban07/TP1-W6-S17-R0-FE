@@ -75,7 +75,7 @@ const AdminProducts = () => {
         </thead>
 
         <tbody className="divide-y divide-gray-200">
-            {products.map((p) => (
+            {products?.length > 0 && products?.map((p) => (
             <tr
                 key={p._id}
                 className="hover:bg-gray-50 transition"
@@ -84,7 +84,7 @@ const AdminProducts = () => {
                 <td className="px-4 py-3">
                 {p.image ? (
                     <img
-                    src={p.image}
+                    src={import.meta.env.VITE_BASE_URL_IMAGE + p.image}
                     alt={p.name}
                     className="w-16 h-16 object-cover rounded-md border"
                     />
